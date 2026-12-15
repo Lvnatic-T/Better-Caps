@@ -1,0 +1,20 @@
+modLoader = 'javafml'
+loaderVersion = '[2,)'
+license = "Lvnatic's General license"
+
+[[mods]]
+modId = 't_better_caps'
+version = '1.3'
+displayName = 'Cobblemon: Better Caps'
+authors = 'Lvnatic'
+description = '''Reworks the Pikachu Caps to be three dimensional.''' 
+logoFile = 'pack.png'
+displayURL = 'https://modrinth.com/project/better-caps' 
+
+[[dependencies.t_better_caps]]
+modId = "cobblemon"
+type = "required"
+reason = "You're missing like the most important mod for this to work. Install/Update it!"
+versionRange = "[1.8.2,)"
+ordering = "AFTER"
+side = "BOTH"

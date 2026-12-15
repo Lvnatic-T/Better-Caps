@@ -1,0 +1,28 @@
+{
+  "species": "cobblemon:pikachu",
+  "order": 5,
+  "variations": [
+    {
+      "aspects": ["partner-cap"],
+      "model": "cobblemon:pikachu_cap_male.geo",
+      "poser": "cobblemon:pikachu_cap",
+      "layers": [
+        {
+          "name": "starter",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_cap_starter.png"
+        }
+      ]
+    },
+    {
+      "aspects": ["partner-cap", "female"],
+      "model": "cobblemon:pikachu_cap_female.geo",
+      "poser": "cobblemon:pikachu_cap",
+      "layers": [
+        {
+          "name": "starter",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_cap_starter.png"
+        }
+      ]
+    }
+  ]
+}
